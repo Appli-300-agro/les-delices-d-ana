@@ -2,17 +2,17 @@
 // Images sélectionnées pour leur haute qualité et leur pertinence
 
 const CATEGORY_IMAGES = {
-  'Plats Signatures': ['https://images.unsplash.com/photo-1504674900247-0877df9cc836','https://images.unsplash.com/photo-1555939594-58d7cb561ad1','https://images.unsplash.com/photo-1604329760661-e71dc83f8f26'],
-  'Entrées': ['https://images.unsplash.com/photo-1512621776951-a57141f2eefd','https://images.unsplash.com/photo-1540189549336-e6e99c3679fe','https://images.unsplash.com/photo-1546069901-ba9599a7e63c'],
-  'Boissons': ['https://images.unsplash.com/photo-1544145945-f90425340c7e','https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd','https://images.unsplash.com/photo-1497515114629-f71d768fd07c'],
-  'Desserts': ['https://images.unsplash.com/photo-1563729784474-d77dbb933a9e','https://images.unsplash.com/photo-1551024601-bec78aea704b','https://images.unsplash.com/photo-1565958011703-44f9829ba187']
+  'Jus Naturels': ['https://images.unsplash.com/photo-1544145945-f90425340c7e','https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd','https://images.unsplash.com/photo-1497515114629-f71d768fd07c'],
+  'Pâtisseries artisanales': ['https://images.unsplash.com/photo-1563729784474-d77dbb933a9e','https://images.unsplash.com/photo-1551024601-bec78aea704b','https://images.unsplash.com/photo-1565958011703-44f9829ba187'],
+  'Service Traiteur': ['https://images.unsplash.com/photo-1504674900247-0877df9cc836','https://images.unsplash.com/photo-1555939594-58d7cb561ad1','https://images.unsplash.com/photo-1604329760661-e71dc83f8f26'],
+  'Formations Pro': ['https://images.unsplash.com/photo-1552664730-d307ca884978','https://images.unsplash.com/photo-1434030216411-0b793f4b4173','https://images.unsplash.com/photo-1522202176988-66273c2fd55f']
 };
 
 const DISH_NAMES = {
-  'Plats Signatures': ['Ndolé Crevettes & Viande', 'Poulet DG Royal', 'Eru & Garri', 'Koki au Piment Douceur', 'Sanga Traditionnel', 'DG de Poisson Braisé'],
-  'Entrées': ['Salade de Fruits de Mer', 'Accras de Morue croustillants', 'Pastels à la viande', 'Nems Exotiques'],
-  'Boissons': ['Jus de Bissap Maison', 'Foléré Gingembre Frais', 'Jus de Baobab Onctueux', 'Punch Exotique'],
-  'Desserts': ['Beignets Haricot Tradition', 'Gateau à la Banane Plantain', 'Mousse de Mangue', 'Tarte Coco']
+  'Jus Naturels': ['Jus de Bissap Maison', 'Foléré Gingembre Frais', 'Cocktail Ananas-Citron', 'Nectar de Goyave', 'Smoothie Mangue-Passion', 'Jus Détox Énergie'],
+  'Pâtisseries artisanales': ['Gâteau d\'Anniversaire Design', 'Muffins aux Fruits', 'Tartelettes Citron Meringuées', 'Croissants pur Beurre', 'Choux à la Crème', 'Cake Marbré Moelleux'],
+  'Service Traiteur': ['Plateau de Mignardises', 'Buffet Cocktail Dînatoire', 'Mises en bouche salées', 'Canapés de Prestige', 'Service de Table Événementiel'],
+  'Formations Pro': ['Atelier Jus de Fruits', 'Masterclass Pâtisserie', 'Stage Conservation Naturelle', 'Formation Traiteur Débutant', 'Séminaire Entreprise']
 };
 const sectorKeys = Object.keys(DISH_NAMES);
 

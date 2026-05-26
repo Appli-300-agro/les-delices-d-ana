@@ -8,9 +8,9 @@ const Footer = () => {
       <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
         {/* Brand */}
         <div>
-          <h3 className="text-white text-lg font-heading font-bold mb-4">les delices d'ana</h3>
+          <h3 className="text-white text-lg font-heading font-bold mb-4">Les Délices d'Ana</h3>
           <p className="text-sm leading-relaxed">
-            Votre partenaire de confiance pour l'équipement professionnel et domestique au Cameroun.
+            Votre artisan du goût à Douala Bapanda. Jus de fruits 100% naturels, pâtisserie fine et centre de formation professionnelle.
           </p>
         </div>
 
@@ -20,7 +20,7 @@ const Footer = () => {
           <ul className="space-y-2 text-sm">
             <li><Link to="/" className="hover:text-white transition-colors">Accueil</Link></li>
             <li><Link to="/a-propos" className="hover:text-white transition-colors">À Propos</Link></li>
-            <li><Link to="/catalogue" className="hover:text-white transition-colors">Catalogue</Link></li>
+            <li><Link to="/catalogue" className="hover:text-white transition-colors">La Carte</Link></li>
             <li><Link to="/contact" className="hover:text-white transition-colors">Contact</Link></li>
           </ul>
         </div>
@@ -38,8 +38,8 @@ const Footer = () => {
         <div>
           <h4 className="text-white font-medium mb-4">Contact</h4>
           <ul className="space-y-2 text-sm">
-            <li>Douala, Cameroun</li>
-            <li>contact@lesdelicesdana.cm</li>
+            <li>Douala, Bapanda</li>
+            <li>contact@lesdelicesdana.com</li>
             <li>+237 696 13 38 05</li>
           </ul>
         </div>
@@ -48,7 +48,7 @@ const Footer = () => {
         <div>
           <h4 className="text-white font-medium mb-4">Suivez-nous</h4>
           <div className="flex gap-4">
-            <a href="https://www.facebook.com/profile.php?id=100079402959054Les" target="_blank" rel="noopener" className="hover:text-primary transition-colors"><Facebook className="w-5 h-5" /></a>
+            <a href="https://www.facebook.com/profile.php?id=100079402959054" target="_blank" rel="noopener" className="hover:text-primary transition-colors"><Facebook className="w-5 h-5" /></a>
             <a href="https://wa.me/237696133805" target="_blank" rel="noopener" className="hover:text-primary transition-colors"><MessageCircle className="w-5 h-5" /></a>
           </div>
         </div>
