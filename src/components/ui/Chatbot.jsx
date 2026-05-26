@@ -5,9 +5,8 @@ import { cn } from '../../utils/cn';
 const Chatbot = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState([
-    { role: 'bot', text: 'Bonjour ! Je suis l\'assistant IA de les delices d'ana. Comment puis-je vous aider aujourd\'hui ?' }
-  ]);
-  const [input, setInput] = useState('');
+    { role: 'bot', text: "Bonjour ! Je suis l'assistant IA de Les Délices d'Ana. Comment puis-je vous aider aujourd'hui ?" }
+  ]);  const [input, setInput] = useState('');
   const scrollRef = useRef(null);
 
   useEffect(() => {
@@ -26,17 +25,19 @@ const Chatbot = () => {
 
     // Simulation réponse IA
     setTimeout(() => {
-      let botResponse = "Je transmets votre demande à notre équipe technique. Pouvez-vous préciser votre secteur d\'activité ?";
-      if (input.toLowerCase().includes('solaire')) {
-        botResponse = "Nous proposons des kits solaires complets. Voulez-vous consulter nos onduleurs hybrides ou nos panneaux monocristallins ?";
+      let botResponse = "Je transmets votre demande à notre service client. Pouvez-vous préciser si votre demande concerne nos jus, nos pâtisseries ou nos formations ?";
+      if (input.toLowerCase().includes('jus') || input.toLowerCase().includes('boisson')) {
+        botResponse = "Nous proposons une large gamme de jus 100% naturels (Bissap, Gingembre, etc.). Souhaitez-vous voir nos formats disponibles ou nos tarifs de gros ?";
+      } else if (input.toLowerCase().includes('formation') || input.toLowerCase().includes('apprendre')) {
+        botResponse = "Nos formations en production de jus et pâtisserie se déroulent à Bapanda. Souhaitez-vous connaître les dates de la prochaine session ?";
       } else if (input.toLowerCase().includes('prix') || input.toLowerCase().includes('coût')) {
-        botResponse = "Nos prix sont affichés sur le catalogue. Nous proposons également des devis personnalisés pour les installations industrielles.";
+        botResponse = "Tous nos prix sont affichés sur la carte. Pour les commandes événementielles ou traiteur, nous établissons des devis personnalisés.";
       }
       setMessages(prev => [...prev, { role: 'bot', text: botResponse }]);
     }, 1000);
-  };
+    };
 
-  return (
+    return (
     <div className="fixed bottom-6 right-6 z-[100] no-print">
       {/* Bouton Flottant */}
       <button
@@ -56,7 +57,7 @@ const Chatbot = () => {
             </div>
             <div>
                 <h3 className="font-bold text-sm">Assistant IA</h3>
-                <p className="text-[10px] opacity-80">En ligne | les delices d'ana</p>
+                <p className="text-[10px] opacity-80">En ligne | Les Délices d'Ana</p>
             </div>
           </div>
 
